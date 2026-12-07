@@ -33,7 +33,7 @@ st.title("Energy Consumption Prediction")
 
 # ---------------- LOAD DATASET ----------------
 
-df = pd.read_csv("D:\\Data Science\\PROJECTS_TOPS\\Machine_Learning_PRJ\\Energy_Consumption_Project\\Energy_Consu.csv")
+df = pd.read_csv("Energy_Consu.csv")
 
 st.sidebar.title("MENU")
 
